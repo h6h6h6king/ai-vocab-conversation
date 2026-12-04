@@ -10,6 +10,12 @@
 
 The pedagogy follows the natural order of language acquisition: **Listening → Speaking → Reading → Writing**. The current version focuses on **listening and speaking** first; reading and writing practice are planned for later releases.
 
+### Why learn words through conversation?
+
+> I have always believed that English is first and foremost a language — a communication tool — and tools are learned through use. Rote memorization from a word list only lets you barely recall the Chinese meaning when you meet the word again; you do not truly master it or use it flexibly, and the efficiency is low. In the past, learners rarely had access to a real English environment. Today, powerful AI agents (I have tried ChatGPT and others myself) make it possible to build that environment anytime, anywhere.
+
+**Recommended companion: *IELTS Vocabulary Bible* (《雅思词汇真经》).** Its vocabulary is organized by scenario, which fits this skill's topic-chat mode well. Each time, screenshot about **10–20 words** from the book and send them to the AI (a multimodal agent that can read images), so it can run the skill workflow and practice speaking with you in context.
+
 ## Features
 
 - **Two learning modes**
@@ -54,6 +60,8 @@ slope, mountain, swamp, ridge, valley, muddy, plateau, plain
 
 You can also start in Chinese, e.g. "帮我用这组单词练口语：……". If you do not have a word list, the coach will suggest one based on your level and interests.
 
+**Screenshots welcome**: if your agent supports image recognition, you can send a screenshot of a word list (about 10–20 words) directly instead of typing it; scenario-based books such as *IELTS Vocabulary Bible* work especially well.
+
 ### 3. Commands
 
 | Command | Action |
@@ -89,7 +97,8 @@ You can also start in Chinese, e.g. "帮我用这组单词练口语：……". I
 ai-vocab-conversation/
 ├── SKILL.md        # The skill itself: the full workflow instructions loaded by the agent
 ├── README.md       # Chinese README
-└── README.en.md    # English README
+├── README.en.md    # English README
+└── LICENSE         # MIT License
 ```
 
 ## Roadmap
@@ -104,4 +113,4 @@ Issues and pull requests are welcome — share your usage experience, scenario i
 
 ## License
 
-No open-source license has been specified yet. If you plan to release this under MIT, Apache-2.0, or another license, confirm it before publishing and add the corresponding `LICENSE` file.
+This project is released under the [MIT License](LICENSE).
